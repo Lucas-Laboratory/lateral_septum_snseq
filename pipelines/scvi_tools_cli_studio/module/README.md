@@ -6,7 +6,7 @@ Legal / license / affiliation note: This repository is provided **as-is**, witho
 
 <p align="left">
   <strong>Version:</strong> 0.5<br>
-  <strong>Last Updated:</strong> 02 November 2025
+  <strong>Last Updated:</strong> 21 January 2026
 </p>
 
 `scvi_tools_cli_studio` packages the scripts required to run GEX-only and multi-modal pipelines built on scvi-tools, including standalone scVI, standalone scANVI, multiVI, and the staged scVI→scANVI refinement track. The CLI handles preprocessing, model training, inference, clustering, and differential expression for single-nucleus RNA-seq (snSEQ) and ATAC-seq experiments.
